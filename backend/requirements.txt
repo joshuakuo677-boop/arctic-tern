@@ -1,0 +1,7 @@
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.34,<1.0
+numpy>=1.26,<3.0
+faiss-cpu>=1.8,<2.0
+neo4j>=5.26,<6.0
+zhipuai>=2.1.5.20250726
+socksio>=1.0,<2.0

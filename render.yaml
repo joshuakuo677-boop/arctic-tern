@@ -1,0 +1,41 @@
+services:
+  - type: web
+    name: arctic-tern-api
+    runtime: python
+    rootDir: backend
+    plan: starter
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    domains:
+      - api.arcticternqa.com
+    envVars:
+      - key: POH_CHAT_PROVIDER
+        value: zhipu
+      - key: POH_CHAT_MODEL
+        value: glm-5
+      - key: POH_EMBEDDING_PROVIDER
+        value: ollama
+      - key: POH_EMBEDDING_MODEL
+        value: bge-m3
+      - key: POH_OLLAMA_BASE_URL
+        sync: false
+      - key: POH_WORKSPACE
+        value: qa_c172s_v1
+      - key: POH_LLM_MAX_CONCURRENCY
+        value: "3"
+      - key: POH_LLM_RESPONSE_MAX_TOKENS
+        value: "16384"
+      - key: POH_DIRECT_CHAT_TEMPERATURE
+        value: "0.3"
+      - key: POH_DIRECT_CHAT_MAX_TOKENS
+        value: "2048"
+      - key: BACKEND_CORS_ORIGINS
+        value: https://arcticternqa.com,https://www.arcticternqa.com
+      - key: ZHIPU_API_KEY
+        sync: false
+      - key: NEO4J_URI
+        sync: false
+      - key: NEO4J_USERNAME
+        sync: false
+      - key: NEO4J_PASSWORD
+        sync: false
