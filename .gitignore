@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+runtime_data/
+runtime_faiss/
+frontend/node_modules/
+frontend/.next/
+frontend/.vercel/
+frontend/.env.local
+frontend/.env
+backend/.venv/
+backend/.env

@@ -1,0 +1,184 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-background: #faf9f6;
+  --color-surface: #ffffff;
+  --color-brand: #00205b;
+  --color-text: #121212;
+  --color-muted: #888888;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font-family: var(--font-body), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+textarea {
+  resize: none;
+}
+
+::selection {
+  background: rgba(0, 32, 91, 0.16);
+}
+
+.chat-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(0, 32, 91, 0.18) transparent;
+}
+
+.chat-scrollbar::-webkit-scrollbar {
+  width: 10px;
+}
+
+.chat-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.chat-scrollbar::-webkit-scrollbar-thumb {
+  border-radius: 999px;
+  background: rgba(0, 32, 91, 0.16);
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+
+#chat-root {
+  min-height: 100vh;
+}
+
+.markdown-content {
+  line-height: 1.65;
+}
+
+.markdown-content > :first-child {
+  margin-top: 0;
+}
+
+.markdown-content > :last-child {
+  margin-bottom: 0;
+}
+
+.markdown-content p,
+.markdown-content ul,
+.markdown-content ol,
+.markdown-content pre,
+.markdown-content blockquote,
+.markdown-content table {
+  margin: 0.85rem 0;
+}
+
+.markdown-content ul,
+.markdown-content ol {
+  padding-left: 1.4rem;
+}
+
+.markdown-content li + li {
+  margin-top: 0.28rem;
+}
+
+.markdown-content code {
+  border-radius: 0.5rem;
+  padding: 0.14rem 0.4rem;
+  font-size: 0.92em;
+  font-family:
+    ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
+    "Courier New", monospace;
+}
+
+.markdown-content pre {
+  overflow-x: auto;
+  border-radius: 1rem;
+  padding: 0.95rem 1rem;
+}
+
+.markdown-content pre code {
+  display: block;
+  padding: 0;
+  background: transparent;
+  border-radius: 0;
+}
+
+.markdown-content blockquote {
+  border-left: 3px solid rgba(0, 32, 91, 0.2);
+  padding-left: 0.95rem;
+  color: #4f4f4f;
+}
+
+.markdown-content table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.96rem;
+}
+
+.markdown-content th,
+.markdown-content td {
+  padding: 0.7rem 0.8rem;
+  text-align: left;
+}
+
+.markdown-content img {
+  max-width: 100%;
+  border-radius: 0.9rem;
+}
+
+.markdown-content-assistant a {
+  color: #00205b;
+}
+
+.markdown-content-assistant code {
+  background: rgba(0, 32, 91, 0.06);
+  color: #00205b;
+}
+
+.markdown-content-assistant pre {
+  background: rgba(0, 32, 91, 0.05);
+}
+
+.markdown-content-assistant th,
+.markdown-content-assistant td {
+  border-bottom: 1px solid rgba(0, 32, 91, 0.08);
+}
+
+.markdown-content-user a {
+  color: #ffffff;
+}
+
+.markdown-content-user code {
+  background: rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+}
+
+.markdown-content-user pre {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.markdown-content-user blockquote {
+  border-left-color: rgba(255, 255, 255, 0.26);
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.markdown-content-user th,
+.markdown-content-user td {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
